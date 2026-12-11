@@ -3,7 +3,7 @@ Convert the string to lowercase so that uppercase and lowercase letters are trea
 Remove all non-alphanumeric characters (spaces, symbols, punctuation) using regex.
 Use two pointers:
 One pointer at the beginning (i)
-One pointer at the end (j)
+One pointer at end (j)
 Compare characters at both pointers:
 If equal → move both pointers (i++, j--)
 If not equal → return false
