@@ -11,3 +11,15 @@ I will upload:
 Language: Java
 
 Start Date: April 2026
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Shubhthakur42/DSA-60-Days-Challenge/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Shubhthakur42/DSA-60-Days-Challenge/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
